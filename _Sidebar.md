@@ -1,0 +1,1 @@
+**ISO Package Manager** · [Download](https://github.com/Anviktor2411/iso-package-manager/releases/latest) · [Theme Shop](https://anviktor2411.github.io/iso-package-manager/) · [README](https://github.com/Anviktor2411/iso-package-manager#readme) · [Report a bug](https://github.com/Anviktor2411/iso-package-manager/issues) · MIT License
